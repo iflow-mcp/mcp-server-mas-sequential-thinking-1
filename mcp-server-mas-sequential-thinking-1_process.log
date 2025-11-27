@@ -1,0 +1,5 @@
+[2025-11-27 13:44:46] ✅ 获取项目信息: mcp-server-mas-sequential-thinking
+[2025-11-27 13:44:47] ✅ Fork完成: iflow-mcp/mcp-server-mas-sequential-thinking-1
+[2025-11-27 13:44:48] ✅ 克隆完成: /Users/hanyepeng/Desktop/Code库/auto-L1-5/auto-mcp-upload/data/mcp-server-mas-sequential-thinking-1[2025-11-27 13:46:00] ✅ 配置文件修改完成: 添加iflow-mcp_前缀
+[2025-11-27 13:46:30] ✅ 构建完成: dist/iflow_mcp_mcp_server_mas_sequential_thinking-0.7.0-py3-none-any.whl
+[2025-11-27 13:52:00] ✅ 本地测试完成: 模块导入成功，MCP服务器可以启动

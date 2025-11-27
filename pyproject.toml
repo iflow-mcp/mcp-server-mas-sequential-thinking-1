@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-mas-sequential-thinking"
+name = "iflow-mcp_mcp-server-mas-sequential-thinking"
 version = "0.7.0"
 description = "MCP Agent Implementation for Sequential Thinking"
 readme = "README.md"
@@ -31,7 +31,7 @@ dev = [
 ]
 
 [project.scripts]
-mcp-server-mas-sequential-thinking = "mcp_server_mas_sequential_thinking.main:run"
+iflow-mcp_mcp-server-mas-sequential-thinking = "mcp_server_mas_sequential_thinking.main:run"
 
 [build-system]
 requires = ["hatchling"]
